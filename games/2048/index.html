@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2048 — Remanso</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='6' fill='%23806331'/><g transform='translate(3.6,3.6) scale(0.7)' stroke='white' stroke-width='2.3' fill='none' stroke-linecap='round' stroke-linejoin='round'><rect x='3' y='13' width='8' height='8' rx='1.5'/><rect x='13' y='13' width='8' height='8' rx='1.5'/><rect x='8' y='3' width='8' height='8' rx='1.5'/></g></svg>" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="game2048.css" />
+</head>
+<body>
+  <div class="top-nav">
+    <a class="back-link" href="../../index.html">← Biblioteca</a>
+    <button class="btn btn-primary" id="btn-new">🔄 Nuevo</button>
+  </div>
+
+  <div class="container">
+    <div class="g-header">
+      <h1>2048</h1>
+      <div class="stats-row">
+        <div class="stat"><span class="label">Puntaje</span><span class="value" id="score">0</span></div>
+        <div class="stat"><span class="label">Mejor</span><span class="value" id="best">0</span></div>
+      </div>
+      <p class="hint-text">Usa las flechas del teclado o desliza con el dedo para mover las fichas.</p>
+    </div>
+
+    <div class="board-wrap">
+      <div class="g-board" id="board"></div>
+    </div>
+  </div>
+
+  <div class="overlay" id="end-overlay">
+    <div class="overlay-card">
+      <h2 id="end-title">🌸 ¡Llegaste a 2048!</h2>
+      <p id="end-message">Puedes seguir jugando si quieres.</p>
+      <div class="overlay-actions">
+        <button class="btn" id="btn-continue">Seguir jugando</button>
+        <button class="btn btn-primary" id="btn-again">Nueva partida</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../js/storage.js"></script>
+  <script src="game2048.js"></script>
+</body>
+</html>

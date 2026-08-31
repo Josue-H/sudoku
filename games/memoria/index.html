@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memoria — Remanso</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='6' fill='%23815567'/><g transform='translate(3.6,3.6) scale(0.7)' stroke='white' stroke-width='2.3' fill='none' stroke-linecap='round' stroke-linejoin='round'><rect x='3' y='7' width='11' height='14' rx='2'/><rect x='10' y='3' width='11' height='14' rx='2'/></g></svg>" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="memoria.css" />
+</head>
+<body>
+  <div class="top-nav">
+    <a class="back-link" href="../../index.html">← Biblioteca</a>
+    <div class="pill-group" id="difficulty-group">
+      <button class="btn" data-level="easy">Fácil</button>
+      <button class="btn" data-level="medium">Medio</button>
+      <button class="btn" data-level="hard">Difícil</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="m-header">
+      <h1>Memoria</h1>
+      <div class="stats-row">
+        <div class="stat"><span class="label">Movimientos</span><span class="value" id="moves">0</span></div>
+        <div class="stat"><span class="label">Tiempo</span><span class="value" id="timer">00:00</span></div>
+        <div class="stat"><span class="label">Parejas</span><span class="value" id="pairs">0/0</span></div>
+      </div>
+    </div>
+
+    <div class="board-wrap">
+      <div class="m-board" id="board"></div>
+    </div>
+
+    <p class="credit">Ilustraciones de flores: <a href="https://github.com/jdecked/twemoji" target="_blank" rel="noopener">Twemoji</a>, CC-BY 4.0.</p>
+  </div>
+
+  <div class="overlay" id="win-overlay">
+    <div class="overlay-card">
+      <h2>🌸 ¡Todas las parejas!</h2>
+      <p id="win-message">Terminaste el tablero.</p>
+      <div class="overlay-actions">
+        <button class="btn btn-primary" id="btn-again">Jugar otra vez</button>
+        <a class="btn" href="../../index.html">Volver a la biblioteca</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../js/storage.js"></script>
+  <script src="../../js/icons.js"></script>
+  <script src="../../js/flower-icons.js"></script>
+  <script src="memoria.js"></script>
+</body>
+</html>

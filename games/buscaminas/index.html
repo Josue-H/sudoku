@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buscaminas — Remanso</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='6' fill='%23815341'/><g transform='translate(3.6,3.6) scale(0.7)' stroke='white' stroke-width='2.3' fill='none' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='13' r='6'/><path d='M8.5 17.7l-1.2 1.6M12 19v1.8M15.5 17.7l1.2 1.6M6.4 13H4.6M17.6 13h1.8'/><path d='M12.8 7.3c1.6-.6 1.7-2.4.2-3.4'/><path d='M13.2 3.4l-1-1.2M13.2 3.4l1.7-.1M13.2 3.4l.1 1.6'/></g></svg>" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="buscaminas.css" />
+</head>
+<body>
+  <div class="top-nav">
+    <a class="back-link" href="../../index.html">← Biblioteca</a>
+    <div class="pill-group" id="difficulty-group">
+      <button class="btn" data-level="easy">Fácil</button>
+      <button class="btn" data-level="medium">Medio</button>
+      <button class="btn" data-level="hard">Difícil</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="ms-header">
+      <h1>Buscaminas</h1>
+      <div class="stats-row">
+        <div class="stat"><span class="label">Minas</span><span class="value" id="mine-count">0</span></div>
+        <button class="btn face-btn" id="btn-reset">🙂</button>
+        <div class="stat"><span class="label">Tiempo</span><span class="value" id="timer">00:00</span></div>
+      </div>
+      <p class="hint-text">Clic izquierdo para descubrir · clic derecho (o mantener pulsado) para marcar 🚩</p>
+    </div>
+
+    <div class="board-wrap">
+      <div class="ms-board" id="board"></div>
+    </div>
+  </div>
+
+  <div class="overlay" id="end-overlay">
+    <div class="overlay-card">
+      <h2 id="end-title">🌿 ¡Bien hecho!</h2>
+      <p id="end-message">Despejaste el campo.</p>
+      <div class="overlay-actions">
+        <button class="btn btn-primary" id="btn-again">Jugar otra vez</button>
+        <a class="btn" href="../../index.html">Volver a la biblioteca</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../js/storage.js"></script>
+  <script src="../../js/icons.js"></script>
+  <script src="buscaminas.js"></script>
+</body>
+</html>

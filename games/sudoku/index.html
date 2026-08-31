@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sudoku — Remanso</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='6' fill='%2346607f'/><g transform='translate(3.6,3.6) scale(0.7)' stroke='white' stroke-width='2.3' fill='none' stroke-linecap='round' stroke-linejoin='round'><rect x='3' y='3' width='18' height='18' rx='2'/><path d='M9 3v18M15 3v18M3 9h18M3 15h18'/></g></svg>" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="sudoku.css" />
+</head>
+<body>
+  <div class="top-nav">
+    <a class="back-link" href="../../index.html">← Biblioteca</a>
+    <div class="pill-group" id="difficulty-group">
+      <button class="btn" data-level="easy">Fácil</button>
+      <button class="btn" data-level="medium">Medio</button>
+      <button class="btn" data-level="hard">Difícil</button>
+      <button class="btn" data-level="expert">Experto</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="sudoku-header">
+      <h1>Sudoku</h1>
+      <div class="stats-row">
+        <div class="stat"><span class="label">Tiempo</span><span class="value" id="timer">00:00</span></div>
+        <div class="stat"><span class="label">Errores</span><span class="value" id="mistakes">0/3</span></div>
+      </div>
+    </div>
+
+    <div class="board-wrap">
+      <div class="sudoku-board" id="board"></div>
+    </div>
+
+    <div class="controls">
+      <div class="numpad" id="numpad"></div>
+      <div class="action-row">
+        <button class="btn" id="btn-erase">🧹 Borrar</button>
+        <button class="btn" id="btn-notes">✏️ Notas</button>
+        <button class="btn" id="btn-hint">💡 Pista</button>
+        <button class="btn btn-primary" id="btn-new">🔄 Nuevo</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="overlay" id="win-overlay">
+    <div class="overlay-card">
+      <h2>🌿 ¡Completado!</h2>
+      <p id="win-message">Terminaste el tablero.</p>
+      <div class="overlay-actions">
+        <button class="btn btn-primary" id="btn-again">Jugar otro</button>
+        <a class="btn" href="../../index.html">Volver a la biblioteca</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../js/storage.js"></script>
+  <script src="sudoku.js"></script>
+</body>
+</html>
